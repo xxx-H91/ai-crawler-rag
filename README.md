@@ -2,6 +2,9 @@
 
 实验 4：使用 Streamlit 构建 Web 应用，并通过 GitHub 部署到 Streamlit Community Cloud。
 
+- **线上地址**：<https://ai-crawler-rag.streamlit.app/>
+- **代码仓库**：<https://github.com/xxx-H91/ai-crawler-rag>
+
 本项目把《Python 数据采集与处理》综合实验的 RAG 数据管道成果做成一个可公开访问的检索与质量分析应用：围绕 Crawl4AI、Firecrawl、ScrapeGraphAI、EasySpider 等 AI 爬虫工具，提供混合检索、来源溯源、语料质量评估与文档浏览。
 
 ## 功能
@@ -38,6 +41,13 @@ streamlit run app.py
 浏览器打开 http://localhost:8501 。应用不依赖任何外部 API Key，所有检索与统计均在本地完成。
 
 ## 部署到 Streamlit Community Cloud
+
+本项目已完成部署：
+
+- 仓库：<https://github.com/xxx-H91/ai-crawler-rag>（分支 `main`，入口 `app.py`）
+- 应用：<https://ai-crawler-rag.streamlit.app/>
+
+复现部署步骤如下：
 
 1. 在 GitHub 新建一个公开仓库（例如 `ai-crawler-rag`）；
 2. 在本地目录执行：
